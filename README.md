@@ -1,6 +1,16 @@
 # ST211 · Automated Software Testing
 Student ID 6805140051
+## Group Work
 
+**Team Name:** Stratofortress
+
+### 1. Lab 04 – Group Assignment
+[View Group Work](https://github.com/BrianHobbies/lab04--group-Stratofortress-)
+
+### 2. ST211 Midterm – Bookstore QA
+[View Group Work](https://github.com/BrianHobbies/st211-midterm--Stratofortress)
+
+---
 Lab exercises adapted from the 192-211 slides, including the existing custom-ID example. AI assistance was used to organize files, implement examples and tests, and run checks. Some demonstrations are combined.
 
 ## [Quiz 01](test_solution.py) · Roman numeral conversion
